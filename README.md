@@ -1,6 +1,9 @@
-# cifra-de-cesar
-Cifra de César em Python, no terminal: criptografa e descriptografa textos com o número de casas e a direção que você escolher.
+# Cifra de César
+
+Programa de terminal em Python que criptografa e descriptografa textos com o número de casas e a direção que você escolher.
+
 ![Cifra de César rodando no terminal](cesar.png)
+
 # Cifra de César
 
 Programa de terminal em Python que criptografa e descriptografa textos usando a cifra de César.
@@ -19,10 +22,10 @@ python cesar.py
 
 ## Exemplo
 
-| Texto | Casas | Direção | Resultado |
-|---|---|---|---|
-| `Cesar, OK!` | 3 | Frente | `Fhvdu, RN!` |
-| `Fhvdu, RN!` | 3 | Trás | `Cesar, OK!` |
+| Texto        | Casas | Direção | Resultado    |
+| ------------ | ----- | ------- | ------------ |
+| `Cesar, OK!` | 3     | Frente  | `Fhvdu, RN!` |
+| `Fhvdu, RN!` | 3     | Trás    | `Cesar, OK!` |
 
 ## O que aprendi
 
